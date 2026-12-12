@@ -1,0 +1,153 @@
+body{
+    font-family: Arial;
+    background-color: #f2f4f8;
+    margin: 0;
+    padding: 20px;
+}
+h1{
+    text-align: center;
+    color: #243b64;
+}
+.container{
+    background-color: white;
+    width: 400px;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 10px;
+}
+h2{
+    text-align: center;
+    color: #333;
+    
+}
+label{
+    display: block;
+    margin-top: 15px;
+}
+input{
+    width:100%;
+    padding : 12px;
+    margin-top:20px;
+    background-color:#f0f2f5;
+    color: rgb(27, 5, 5);
+    border:none;
+    border-radius:5px;
+    cursor: pointer;
+
+
+}
+button{
+    width:100%;
+    padding:12px;
+    margin-top:20px;
+    background: #243b64;
+    color:white;
+    border:none;
+    border-radius: 5px;
+    cursor:pointer;
+    transition: 0.3s;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: #36588f;
+    transform: translateY(-2px);
+}
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 25px;
+    background-color: white;
+}
+
+th {
+    background-color: #243b64;
+    color: white;
+    padding: 12px;
+}
+
+td {
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+tr:hover {
+    background-color: #f2f4f8;
+}
+
+td button {
+    width: auto;
+    padding: 8px 12px;
+    margin: 5px;
+}
+
+td button:first-child {
+    background-color: #243b64;
+}
+
+td button:last-child {
+    background-color: #dc3545;
+}
+
+#searchInput {
+    width: 75%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin-right: 5px;
+    cursor: text;
+}
+
+#searchInput:focus {
+    border-color: #243b64;
+    outline: none;
+}
+
+#searchInput + button {
+    width: 20%;
+    margin-top: 0;
+    padding: 12px;
+}
+
+
+@media screen and (max-width: 600px) {
+
+    body {
+        padding: 10px;
+    }
+
+    .container {
+        width: 100%;
+        padding: 15px;
+        margin: 15px auto;
+    }
+
+    table {
+        font-size: 12px;
+    }
+
+    th, td {
+        padding: 8px 4px;
+    }
+
+    td button {
+        padding: 6px;
+        margin: 3px;
+        font-size: 11px;
+    }
+
+    #searchInput {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+
+    #searchInput + button {
+        width: 100%;
+    }
+}
+
+
+
